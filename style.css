@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poiret+One&display=swap');
+
+body {
+  font-family: 'Poiret One', sans-serif;
+  background-color: #1a1a1a;
+  background-image: url('./images/gifmoon.gif');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  color: #fff;
+  margin: 0;
+}
+
+/* Fondo especial para integrantes.html */
+body.integrantes-bg {
+  background-image: url('./images/pngnieve.gif');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Centrar el título principal arriba */
+.main-title {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 0 8px #fff, 0 0 20px #fff, 0 0 40px #b3eaff;
+}
+
+/* Menú de navegación moderno */
+.menu-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.btn-menu {
+  background: #222;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background 0.3s;
+}
+
+.btn-menu:hover {
+  background: #444;
+}
+0000  |+
